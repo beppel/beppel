@@ -1,10 +1,8 @@
 # Hi, I'm Beppe 👋
 
-I'm a software developer with a passion for technology and building things that solve real problems.
+I'm a software developer with experience since 2008, mainly working with C# and the .NET ecosystem.
 
-I've been developing software since 2008, mainly working with the .NET ecosystem and Microsoft technologies.
-
-I enjoy exploring new technologies, experimenting with ideas and turning them into practical projects.
+I enjoy building practical software, exploring new technologies and experimenting with self-hosted infrastructure. This profile brings together some of my development projects and technical interests.
 
 ## 🛠️ Technologies & Tools
 
@@ -14,38 +12,31 @@ I enjoy exploring new technologies, experimenting with ideas and turning them in
 - SQL Server
 
 **Infrastructure & DevOps**
-- Docker
-- Kubernetes
+- Docker, Kubernetes
 - Couchbase
-- Linux & Self-hosting
+- Linux & self-hosting
 
-## 🚀 Featured Projects
-
-A few things I've been working on:
-
-- **Reggex** – A desktop tool for working with regular expressions.
-- **FileFlow** – A lightweight Windows application for automated file management.
-- **ScrutinyBridge** – A project to integrate external disk monitoring data into Scrutiny.
-
-## 🏠 Beyond Software Development
-
-When I'm not writing code, I'm probably experimenting with my homelab.
-
-I'm interested in:
-- Self-hosting and home infrastructure
-- Linux and Docker
+**Other interests**
 - Home automation
 - Networking and monitoring
-- Open source software
+- Homelab infrastructure
 
-I enjoy understanding how things work and finding ways to make them work better.
+## 🚀 Selected Public Projects
+
+- **[Reggex](https://github.com/beppel/Reggex)** — A desktop application for building and testing .NET regular expressions.
+- **[HomelabAssets](https://github.com/beppel/HomelabAssets)** — Assets and resources related to my homelab.
 
 ## ✍️ Writing
 
-I also share my experiments, projects and things I learn on my blog:
+I share experiments, projects, lessons learned and practical experiences on my blog:
 
 **[Beppe's bloG](https://beppestech.wordpress.com/)**
 
+## 🔗 Find me elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/giuseppe-lombardi-47079a21/)
+- [Beppe's bloG](https://beppestech.wordpress.com/)
+
 ---
 
-Thanks for stopping by!
+*Quello che provo, quello che imparo, quello che condivido.*
