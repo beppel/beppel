@@ -1,42 +1,44 @@
 # Hi, I'm Beppe 👋
 
-I'm a software developer with experience since 2008, mainly working with C# and the .NET ecosystem.
+I'm a software developer with experience since 2008, mainly focused on the .NET ecosystem and Microsoft technologies.
 
-I enjoy building practical software, exploring new technologies and experimenting with self-hosted infrastructure. This profile brings together some of my development projects and technical interests.
+I enjoy designing and building software solutions, exploring new technologies and turning ideas into practical projects.
 
 ## 🛠️ Technologies & Tools
 
 **Development**
-- C#, .NET, WPF
+- C#, .NET
+- WPF
 - REST APIs & Web Services
 - SQL Server
 
 **Infrastructure & DevOps**
-- Docker, Kubernetes
+- Docker
+- Kubernetes
 - Couchbase
-- Linux & self-hosting
+- Linux
 
-**Other interests**
-- Home automation
-- Networking and monitoring
-- Homelab infrastructure
+## 🚀 Featured Project
 
-## 🚀 Selected Public Projects
+### [Reggex](https://github.com/beppel/Reggex)
 
-- **[Reggex](https://github.com/beppel/Reggex)** — A desktop application for building and testing .NET regular expressions.
-- **[HomelabAssets](https://github.com/beppel/HomelabAssets)** — Assets and resources related to my homelab.
+A desktop application for building, testing and working with regular expressions in .NET.
+
+Built with C# and .NET 10, using Avalonia UI. Available for Windows and Linux.
+
+## 🏠 Beyond Software Development
+
+I'm also interested in self-hosting and home infrastructure.
+
+I enjoy experimenting with my homelab, exploring Linux and Docker, working with home automation and improving the way services are deployed and monitored.
 
 ## ✍️ Writing
 
-I share experiments, projects, lessons learned and practical experiences on my blog:
+I share projects, experiments, technical experiences and things I learn on my blog:
 
 **[Beppe's bloG](https://beppestech.wordpress.com/)**
 
-## 🔗 Find me elsewhere
+## 🔗 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/giuseppe-lombardi-47079a21/)
-- [Beppe's bloG](https://beppestech.wordpress.com/)
-
----
-
-*Quello che provo, quello che imparo, quello che condivido.*
+- [Blog – Beppe's bloG](https://beppestech.wordpress.com/)
